@@ -63,18 +63,20 @@ This project demonstrates the use of Python-based data analysis and Power BI vis
 
 ---
 
-Dashboard Screenshots
+**Dashboard Screenshots**
 
-1. Loan Portfolio Overview
+**1. Loan Portfolio Overview**
  <img width="1920" height="1080" alt="Screenshot 2026-12-03 181000" src="https://github.com/user-attachments/assets/2bb2a433-dcc1-4d58-97e7-058ba11d6b4e" />
   
 
+**2. Loan Default Risk Analysis**
+   <img width="1920" height="1080" alt="Screenshot 2026-12-03 181006" src="https://github.com/user-attachments/assets/5ec39d3a-fd5d-4709-8e12-154aa4dbf958" />
 
+**3. Borrower Profile & Default Risk Analysis**
+   <img width="1920" height="1080" alt="Screenshot 2026-12-03 181014" src="https://github.com/user-attachments/assets/c46d6332-5d68-445e-8e8e-b96f9d1a3822" />
 
-
-
-
-
+**4. Loan Characteristics Analysis**
+   <img width="1920" height="1080" alt="Screenshot 2026-12-03 181019" src="https://github.com/user-attachments/assets/ca89cf99-ee83-43cd-b412-bdbd6731a173" />
 
 
 
